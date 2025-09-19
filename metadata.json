@@ -1,0 +1,5 @@
+{
+  "name": "The Best - Polling Admin Dashboard",
+  "description": "An admin dashboard for managing polls for public figures. Allows for the creation and management of categories, candidates, and sponsors, as well as tracking votes.",
+  "requestFramePermissions": []
+}
